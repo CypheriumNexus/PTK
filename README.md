@@ -9,7 +9,13 @@ Academic projects, coursework, research, and professional development completed 
 
 ### Academic Excellence · Leadership · Scholarship · Service
 
-<img src="https://upload.wikimedia.org/wikipedia/en/thumb/7/7c/Phi_Theta_Kappa_Honor_Society_logo.svg/240px-Phi_Theta_Kappa_Honor_Society_logo.svg.png" width="130" alt="Phi Theta Kappa Logo"/>
+<p align="center">
+  <img
+    src="Assets/PTK.jpg"
+    alt="Phi Theta Kappa Honor Society Logo"
+    width="300"
+  >
+</p>
 
 **Member | Alpha Zeta Beta Chapter**
 
@@ -36,7 +42,7 @@ The EDGE sections below organize credential artwork by program area. Each displa
   >
 </p>
 
-<hr>
+---
 
 <!-- PTK MEMBERSHIP CARD -->
 <h3 align="center">Membership Card</h3>
@@ -258,12 +264,17 @@ PTK/
 │
 ├── README.md
 │
+├── Assets/
+│   ├── PTK.jpg
+│   ├── PTK.png
+│   └── PTK_Seal.png
+│
 ├── Docs/
 │   ├── FB_IMG_1722955737442.jpg
-│   ├── PTK Membership Card.jpg
 │   ├── Graduation Set Order.pdf
 │   ├── PTK Activities Transcript.pdf
 │   ├── think2perform.pdf
+│   ├── PTK Membership Card.jpg
 │   │
 │   ├── Membership Certificate/
 │   │   ├── PTK Membership Card.jpg
@@ -273,36 +284,90 @@ PTK/
 │   │   └── PTK Membership Certificate.pdf
 │   │
 │   └── PTK Letter of Recommendation/
+│       ├── PTK Letter of Recommendation.jpg
+│       ├── PTK Letter of Recommendation.pdf
+│       └── Transcript.jpg
 │
 └── PTK EDGE/
+    ├── PTK Activities Transcript.pdf
+    ├── PTK Edge.png
+    ├── PTK.jpg
     │
     ├── Advocacy Edge/
     │   ├── Be Collaborative/
+    │   │   ├── Be Collaborative - Advocacy.pdf
+    │   │   └── Phi_Theta_Kappa_Advocacy_Edge_Be_Collaborative.png
+    │   │
     │   ├── Be Informed/
+    │   │   ├── Be Informed.pdf
+    │   │   └── Phi_Theta_Kappa_Advocacy_Edge_Be_Informed.png
+    │   │
     │   ├── Be Intentional/
+    │   │   ├── Be Intentional.pdf
+    │   │   └── Phi_Theta_Kappa_Advocacy_Edge_Be_Intentional.png
+    │   │
     │   └── Be the Change/
+    │       ├── Be The Change - Summary.pdf
+    │       └── Phi_Theta_Kappa_Advocacy_Edge_Be_The_Change.png
     │
     ├── Competitive Edge/
     │   ├── Collaborate/
+    │   │   ├── Competitive Excellence_Collaborate Badge Recipient Details-1.png
+    │   │   └── Phi_Theta_Kappa_Competitive_Excellence_Collaborate.png
+    │   │
     │   ├── Connect/
+    │   │   ├── Competitive Excellence_Connect Badge Recipient Details-1.png
+    │   │   ├── Competitive Excellence_Connect Badge Recipient Details.pdf
+    │   │   └── Phi_Theta_Kappa_Competitive_Excellence_Connect.png
+    │   │
     │   ├── Grow/
+    │   │   ├── Competitive Excellence_Grow Badge Recipient Details-1.png
+    │   │   ├── Competitive Excellence_Grow Badge Recipient Details.pdf
+    │   │   └── Phi_Theta_Kappa_Competitive_Excellence_Grow.png
+    │   │
     │   ├── Perform/
+    │   │   ├── Competitive Excellence_Perform Badge Recipient Details-1.png
+    │   │   ├── Competitive Excellence_Perform Badge Recipient Details.pdf
+    │   │   └── Phi_Theta_Kappa_Competitive_Excellence_Perform.png
+    │   │
     │   └── Think/
+    │       ├── Competitive Excellence_Think Badge Recipient Details-1.png
+    │       ├── Competitive Excellence_Think Badge Recipient Details.pdf
+    │       └── Phi_Theta_Kappa_Competitive_Excellence_Think_Badge.png
     │
     ├── Employment Edge/
     │   ├── Achieve/
+    │   │   ├── Employment - Achieve.pdf
+    │   │   ├── Phi Theta Kappa Career Excellence - ACHIEVE-1.png
+    │   │   └── Phi_Theta_Kappa_Career_Excellence_ACHIEVE.png
+    │   │
     │   ├── Act/
+    │   │   ├── Employment - Act.pdf
+    │   │   ├── Phi Theta Kappa Career Excellence - Act Badge-1.png
+    │   │   └── Phi_Theta_Kappa_Career_Excellence_ACT.png
+    │   │
     │   ├── Advance/
+    │   │   ├── Phi Theta Kappa Career Excellence - ADVANCE-1.png
+    │   │   ├── Phi Theta Kappa Career Excellence - ADVANCE.pdf
+    │   │   └── Phi_Theta_Kappa_Career_Excellence_ADVANCE.png
+    │   │
     │   └── Aim/
+    │       ├── Phi_Theta_Kappa_Career_Excellence_AIM BADGE-1.png
+    │       ├── Phi_Theta_Kappa_Career_Excellence_AIM BADGE.pdf
+    │       └── Phi_Theta_Kappa_Career_Excellence_AIM BADGE.png
     │
-    ├── Research Edge/
-    │   ├── Action/
-    │   ├── Impact/
-    │   └── Investigation/
-    │
-    ├── PTK Activities Transcript.pdf
-    ├── PTK Edge.png
-    └── PTK.jpg
+    └── Research Edge/
+        ├── Action/
+        │   ├── Action Badge.pdf
+        │   └── Phi_Theta_Kappa_Research_Excellence_Action.png
+        │
+        ├── Impact/
+        │   ├── PTK_EDGE_Impact_Report_Summary.pdf
+        │   └── Phi_Theta_Kappa_Research_Excellence_Impact.png
+        │
+        └── Investigation/
+            ├── Investigation Badge.pdf
+            └── Phi_Theta_Kappa_Research_Excellence_Investigation.png
 ```
 
 ## Licensing & Intellectual Property
