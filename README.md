@@ -25,6 +25,55 @@ This repository is a personal record of academic recognition, professional devel
 
 The EDGE sections below organize credential artwork by program area. Each displayed image uses its corresponding image file in the repository. Where a PDF credential record is present in the same folder, the badge image links to that PDF.
 
+<!-- PTK MEMBERSHIP CERTIFICATE -->
+<h3 align="center">Membership Certificate</h3>
+
+<p align="center">
+  <img
+    src="Docs/Membership%20Certificate/PTK%20Membership%20Certificate.jpg"
+    alt="Phi Theta Kappa Membership Certificate"
+    width="75%"
+  >
+</p>
+
+<hr>
+
+<!-- PTK MEMBERSHIP CARD -->
+<h3 align="center">Membership Card</h3>
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <strong>Front</strong><br>
+      <img
+        src="Docs/Membership%20Certificate/PTK%20Membership%20Card%20Front.jpg"
+        alt="Phi Theta Kappa Membership Card - Front"
+        width="95%"
+      >
+    </td>
+    <td align="center" width="50%">
+      <strong>Back</strong><br>
+      <img
+        src="Docs/Membership%20Certificate/PTK%20Membership%20Card%20Back.jpg"
+        alt="Phi Theta Kappa Membership Card - Back"
+        width="95%"
+      >
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="Docs/Membership%20Certificate/PTK%20Membership%20Certificate.pdf">
+    View Certificate (PDF)
+  </a>
+  &nbsp;|&nbsp;
+  <a href="Docs/Membership%20Certificate/PTK%20Membership%20Card.pdf">
+    View Membership Card (PDF)
+  </a>
+</p>
+
+---
+
 <h2 align="center">PTK EDGE Badges</h2>
 
 <table align="center">
