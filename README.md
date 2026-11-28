@@ -1,3 +1,4 @@
+
 # PTK
 
 Academic projects, coursework, research, and professional development completed throughout my academic journey as a Phi Theta Kappa Honor Society member. This repository documents academic recognition, leadership development, and EDGE credentials.
@@ -24,129 +25,103 @@ This repository is a personal record of academic recognition, professional devel
 
 The EDGE sections below organize credential artwork by program area. Each displayed image uses its corresponding image file in the repository. Where a PDF credential record is present in the same folder, the badge image links to that PDF.
 
-## EDGE Digital Badges
+<h2 align="center">PTK EDGE Badges</h2>
 
-### Advocacy Edge
-
-<table>
+<table align="center">
+  <!-- ADVOCACY EDGE -->
   <tr>
-    <td align="center" valign="top" width="25%">
-      <a href="PTK%20EDGE/Advocacy%20Edge/Be%20Collaborative/Be%20Collaborative%20-%20Advocacy.pdf">
-        <img src="PTK%20EDGE/Advocacy%20Edge/Be%20Collaborative/Phi_Theta_Kappa_Advocacy_Edge_Be_Collaborative.png" width="150" alt="Be Collaborative badge"/>
-      </a><br/>
-      <strong>Be Collaborative</strong>
+    <th colspan="5">Advocacy Edge</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="PTK%20EDGE/Advocacy%20Edge/Be%20Collaborative/Phi_Theta_Kappa_Advocacy_Edge_Be_Collaborative.png" width="100"><br>
+      <b>Be Collaborative</b>
     </td>
-    <td align="center" valign="top" width="25%">
-      <a href="PTK%20EDGE/Advocacy%20Edge/Be%20Informed/Be%20Informed.pdf">
-        <img src="PTK%20EDGE/Advocacy%20Edge/Be%20Informed/Phi_Theta_Kappa_Advocacy_Edge_Be_Informed.png" width="150" alt="Be Informed badge"/>
-      </a><br/>
-      <strong>Be Informed</strong>
+    <td align="center">
+      <img src="PTK%20EDGE/Advocacy%20Edge/Be%20Informed/Phi_Theta_Kappa_Advocacy_Edge_Be_Informed.png" width="100"><br>
+      <b>Be Informed</b>
     </td>
-    <td align="center" valign="top" width="25%">
-      <a href="PTK%20EDGE/Advocacy%20Edge/Be%20Intentional/Be%20Intentional.pdf">
-        <img src="PTK%20EDGE/Advocacy%20Edge/Be%20Intentional/Phi_Theta_Kappa_Advocacy_Edge_Be_Intentional.png" width="150" alt="Be Intentional badge"/>
-      </a><br/>
-      <strong>Be Intentional</strong>
+    <td align="center">
+      <img src="PTK%20EDGE/Advocacy%20Edge/Be%20Intentional/Phi_Theta_Kappa_Advocacy_Edge_Be_Intentional.png" width="100"><br>
+      <b>Be Intentional</b>
     </td>
-    <td align="center" valign="top" width="25%">
-      <a href="PTK%20EDGE/Advocacy%20Edge/Be%20the%20Change/Be%20The%20Change%20-%20Summary.pdf">
-        <img src="PTK%20EDGE/Advocacy%20Edge/Be%20the%20Change/Phi_Theta_Kappa_Advocacy_Edge_Be_The_Change.png" width="150" alt="Be the Change badge"/>
-      </a><br/>
-      <strong>Be the Change</strong>
+    <td align="center">
+      <img src="PTK%20EDGE/Advocacy%20Edge/Be%20the%20Change/Phi_Theta_Kappa_Advocacy_Edge_Be_The_Change.png" width="100"><br>
+      <b>Be the Change</b>
+    </td>
+    <td></td>
+  </tr>
+
+  <!-- COMPETITIVE EDGE -->
+  <tr>
+    <th colspan="5">Competitive Edge</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="PTK%20EDGE/Competitive%20Edge/Collaborate/Phi_Theta_Kappa_Competitive_Excellence_Collaborate.png" width="100"><br>
+      <b>Collaborate</b>
+    </td>
+    <td align="center">
+      <img src="PTK%20EDGE/Competitive%20Edge/Connect/Phi_Theta_Kappa_Competitive_Excellence_Connect.png" width="100"><br>
+      <b>Connect</b>
+    </td>
+    <td align="center">
+      <img src="PTK%20EDGE/Competitive%20Edge/Grow/Phi_Theta_Kappa_Competitive_Excellence_Grow.png" width="100"><br>
+      <b>Grow</b>
+    </td>
+    <td align="center">
+      <img src="PTK%20EDGE/Competitive%20Edge/Perform/Phi_Theta_Kappa_Competitive_Excellence_Perform.png" width="100"><br>
+      <b>Perform</b>
+    </td>
+    <td align="center">
+      <img src="PTK%20EDGE/Competitive%20Edge/Think/Phi_Theta_Kappa_Competitive_Excellence_Think.png" width="100"><br>
+      <b>Think</b>
     </td>
   </tr>
-</table>
 
-### Competitive Edge
-
-<table>
+  <!-- EMPLOYMENT EDGE -->
   <tr>
-    <td align="center" valign="top" width="20%">
-      <a href="PTK%20EDGE/Competitive%20Edge/Collaborate/Competitive%20Excellence_Collaborate%20Badge%20Recipient%20Details-1.png">
-        <img src="PTK%20EDGE/Competitive%20Edge/Collaborate/Phi_Theta_Kappa_Competitive_Excellence_Collaborate.png" width="140" alt="Collaborate badge"/>
-      </a><br/>
-      <strong>Collaborate</strong>
-    </td>
-    <td align="center" valign="top" width="20%">
-      <a href="PTK%20EDGE/Competitive%20Edge/Connect/Competitive%20Excellence_Connect%20Badge%20Recipient%20Details.pdf">
-        <img src="PTK%20EDGE/Competitive%20Edge/Connect/Phi_Theta_Kappa_Competitive_Excellence_Connect.png" width="140" alt="Connect badge"/>
-      </a><br/>
-      <strong>Connect</strong>
-    </td>
-    <td align="center" valign="top" width="20%">
-      <a href="PTK%20EDGE/Competitive%20Edge/Grow/Competitive%20Excellence_Grow%20Badge%20Recipient%20Details.pdf">
-        <img src="PTK%20EDGE/Competitive%20Edge/Grow/Phi_Theta_Kappa_Competitive_Excellence_Grow.png" width="140" alt="Grow badge"/>
-      </a><br/>
-      <strong>Grow</strong>
-    </td>
-    <td align="center" valign="top" width="20%">
-      <a href="PTK%20EDGE/Competitive%20Edge/Perform/">
-        <img src="PTK%20EDGE/Competitive%20Edge/Perform/Phi_Theta_Kappa_Competitive_Excellence_Perform.png" width="140" alt="Perform badge"/>
-      </a><br/>
-      <strong>Perform</strong>
-    </td>
-    <td align="center" valign="top" width="20%">
-      <a href="PTK%20EDGE/Competitive%20Edge/Think/">
-        <img src="PTK%20EDGE/Competitive%20Edge/Think/Phi_Theta_Kappa_Competitive_Excellence_Think.png" width="140" alt="Think badge"/>
-      </a><br/>
-      <strong>Think</strong>
-    </td>
+    <th colspan="5">Employment Edge</th>
   </tr>
-</table>
-
-### Employment Edge
-
-<table>
   <tr>
-    <td align="center" valign="top" width="25%">
-      <a href="PTK%20EDGE/Employment%20Edge/Achieve/">
-        <img src="PTK%20EDGE/Employment%20Edge/Achieve/Phi_Theta_Kappa_Career_Excellence_ACHIEVE.png" width="150" alt="Achieve badge"/>
-      </a><br/>
-      <strong>Achieve</strong>
+    <td align="center">
+      <img src="PTK%20EDGE/Employment%20Edge/Achieve/Phi_Theta_Kappa_Career_Excellence_ACHIEVE.png" width="100"><br>
+      <b>Achieve</b>
     </td>
-    <td align="center" valign="top" width="25%">
-      <a href="PTK%20EDGE/Employment%20Edge/Act/Employment%20-%20Act.pdf">
-        <img src="PTK%20EDGE/Employment%20Edge/Act/Phi_Theta_Kappa_Career_Excellence_ACT.png" width="150" alt="Act badge"/>
-      </a><br/>
-      <strong>Act</strong>
+    <td align="center">
+      <img src="PTK%20EDGE/Employment%20Edge/Act/Phi_Theta_Kappa_Career_Excellence_ACT.png" width="100"><br>
+      <b>Act</b>
     </td>
-    <td align="center" valign="top" width="25%">
-      <a href="PTK%20EDGE/Employment%20Edge/Advance/Phi%20Theta%20Kappa%20Career%20Excellence%20-%20ADVANCE.pdf">
-        <img src="PTK%20EDGE/Employment%20Edge/Advance/Phi_Theta_Kappa_Career_Excellence_ADVANCE.png" width="150" alt="Advance badge"/>
-      </a><br/>
-      <strong>Advance</strong>
+    <td align="center">
+      <img src="PTK%20EDGE/Employment%20Edge/Advance/Phi_Theta_Kappa_Career_Excellence_ADVANCE.png" width="100"><br>
+      <b>Advance</b>
     </td>
-    <td align="center" valign="top" width="25%">
-      <a href="PTK%20EDGE/Employment%20Edge/Aim/Phi_Theta_Kappa_Career_Excellence_AIM%20BADGE.pdf">
-        <img src="PTK%20EDGE/Employment%20Edge/Aim/Phi_Theta_Kappa_Career_Excellence_AIM%20BADGE.png" width="150" alt="Aim badge"/>
-      </a><br/>
-      <strong>Aim</strong>
+    <td align="center">
+      <img src="PTK%20EDGE/Employment%20Edge/Aim/Phi_Theta_Kappa_Career_Excellence_AIM%20BADGE.png" width="100"><br>
+      <b>Aim</b>
     </td>
+    <td></td>
   </tr>
-</table>
 
-### Research Edge
-
-<table>
+  <!-- RESEARCH EDGE -->
   <tr>
-    <td align="center" valign="top" width="33%">
-      <a href="PTK%20EDGE/Research%20Edge/Action/Action%20Badge.pdf">
-        <img src="PTK%20EDGE/Research%20Edge/Action/Phi_Theta_Kappa_Research_Excellence_Action.png" width="150" alt="Action badge"/>
-      </a><br/>
-      <strong>Action</strong>
+    <th colspan="5">Research Edge</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="PTK%20EDGE/Research%20Edge/Action/Phi_Theta_Kappa_Research_Excellence_Action.png" width="100"><br>
+      <b>Action</b>
     </td>
-    <td align="center" valign="top" width="33%">
-      <a href="PTK%20EDGE/Research%20Edge/Impact/PTK_EDGE_Impact_Report_Summary.pdf">
-        <img src="PTK%20EDGE/Research%20Edge/Impact/Phi_Theta_Kappa_Research_Excellence_Impact.png" width="150" alt="Impact badge"/>
-      </a><br/>
-      <strong>Impact</strong>
+    <td align="center">
+      <img src="PTK%20EDGE/Research%20Edge/Impact/Phi_Theta_Kappa_Research_Excellence_Impact.png" width="100"><br>
+      <b>Impact</b>
     </td>
-    <td align="center" valign="top" width="33%">
-      <a href="PTK%20EDGE/Research%20Edge/Investigation/Investigation%20Badge.pdf">
-        <img src="PTK%20EDGE/Research%20Edge/Investigation/Phi_Theta_Kappa_Research_Excellence_Investigation.png" width="150" alt="Investigation badge"/>
-      </a><br/>
-      <strong>Investigation</strong>
+    <td align="center">
+      <img src="PTK%20EDGE/Research%20Edge/Investigation/Phi_Theta_Kappa_Research_Excellence_Investigation.png" width="100"><br>
+      <b>Investigation</b>
     </td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
 
