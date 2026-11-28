@@ -74,7 +74,7 @@ The EDGE sections below organize credential artwork by program area. Each displa
       <b>Perform</b>
     </td>
     <td align="center">
-      <img src="PTK%20EDGE/Competitive%20Edge/Think/Phi_Theta_Kappa_Competitive_Excellence_Think.png" width="100"><br>
+      <img src="PTK%20EDGE/Competitive%20Edge/Think/Phi_Theta_Kappa_Competitive_Excellence_Think_Badge.png" width="100" alt="Think Badge"><br>
       <b>Think</b>
     </td>
   </tr>
