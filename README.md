@@ -41,36 +41,83 @@ The EDGE sections below organize credential artwork by program area. Each displa
 <!-- PTK MEMBERSHIP CARD -->
 <h3 align="center">Membership Card</h3>
 
-<table align="center" width="100%">
+<table width="100%">
   <tr>
-    <td align="center" width="50%">
-      <strong>Front</strong><br>
-      <img
-        src="Docs/Membership%20Certificate/PTK%20Membership%20Card%20Front.jpg"
-        alt="Phi Theta Kappa Membership Card - Front"
-        width="95%"
-      >
+    <td width="55%" valign="middle" align="left">
+      <h4>Official Phi Theta Kappa Membership Identification</h4>
+      <p>
+        The Phi Theta Kappa membership card serves as official
+        identification of membership in the international honor society.
+        It recognizes membership in an organization dedicated to academic
+        excellence, scholarship, leadership, and service.
+      </p>
+      <p>
+        Membership reflects participation in the Phi Theta Kappa community
+        and recognition of academic achievement at the college level.
+      </p>
+      <p>
+        <a href="Docs/Membership%20Certificate/PTK%20Membership%20Card.pdf">
+          View Membership Card (PDF)
+        </a>
+      </p>
     </td>
-    <td align="center" width="50%">
-      <strong>Back</strong><br>
+    <td width="45%" valign="middle" align="center">
       <img
-        src="Docs/Membership%20Certificate/PTK%20Membership%20Card%20Back.jpg"
-        alt="Phi Theta Kappa Membership Card - Back"
+        src="Docs/PTK%20Membership%20Card.jpg"
+        alt="Phi Theta Kappa Membership Card"
         width="95%"
       >
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <a href="Docs/Membership%20Certificate/PTK%20Membership%20Certificate.pdf">
-    View Certificate (PDF)
-  </a>
-  &nbsp;|&nbsp;
-  <a href="Docs/Membership%20Certificate/PTK%20Membership%20Card.pdf">
-    View Membership Card (PDF)
-  </a>
-</p>
+---
+
+<!-- LETTER OF RECOMMENDATION -->
+<h2 align="center">Letter of Recommendation</h2>
+
+<table width="100%">
+  <tr>
+    <td width="45%" align="center" valign="middle">
+      <a href="Docs/PTK%20Letter%20of%20Recommendation/PTK%20Letter%20of%20Recommendation.pdf">
+        <img
+          src="Docs/PTK%20Letter%20of%20Recommendation/PTK%20Letter%20of%20Recommendation.jpg"
+          alt="Phi Theta Kappa Letter of Recommendation"
+          width="95%"
+        >
+      </a>
+    </td>
+    <td width="55%" valign="middle" align="left">
+      <h3>Academic Recognition &amp; Recommendation</h3>
+      <p>
+        This letter of recommendation recognizes my academic achievements,
+        personal qualities, and commitment to continued growth. It serves
+        as supporting documentation of my qualifications and involvement
+        with Phi Theta Kappa Honor Society.
+      </p>
+      <p>
+        The recommendation provides additional context regarding my
+        academic character, accomplishments, and potential for future
+        educational and professional opportunities.
+      </p>
+      <p>
+        <strong>Supporting Documentation:</strong>
+      </p>
+      <ul>
+        <li>
+          <a href="Docs/PTK%20Letter%20of%20Recommendation/PTK%20Letter%20of%20Recommendation.pdf">
+            View Full Letter of Recommendation (PDF)
+          </a>
+        </li>
+        <li>
+          <a href="Docs/PTK%20Letter%20of%20Recommendation/Transcript.jpg">
+            View Supporting Transcript
+          </a>
+        </li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -208,29 +255,54 @@ My academic and professional development interests include:
 
 ```text
 PTK/
+│
 ├── README.md
+│
+├── Docs/
+│   ├── FB_IMG_1722955737442.jpg
+│   ├── PTK Membership Card.jpg
+│   ├── Graduation Set Order.pdf
+│   ├── PTK Activities Transcript.pdf
+│   ├── think2perform.pdf
+│   │
+│   ├── Membership Certificate/
+│   │   ├── PTK Membership Card.jpg
+│   │   ├── PTK Membership Card.pdf
+│   │   ├── PTK Membership Certificate.jpg
+│   │   ├── PTK Membership Certificate (2).jpg
+│   │   └── PTK Membership Certificate.pdf
+│   │
+│   └── PTK Letter of Recommendation/
+│
 └── PTK EDGE/
+    │
     ├── Advocacy Edge/
     │   ├── Be Collaborative/
     │   ├── Be Informed/
     │   ├── Be Intentional/
     │   └── Be the Change/
+    │
     ├── Competitive Edge/
     │   ├── Collaborate/
     │   ├── Connect/
     │   ├── Grow/
     │   ├── Perform/
     │   └── Think/
+    │
     ├── Employment Edge/
     │   ├── Achieve/
     │   ├── Act/
     │   ├── Advance/
     │   └── Aim/
+    │
     ├── Research Edge/
     │   ├── Action/
     │   ├── Impact/
     │   └── Investigation/
-    └── PTK Activities Transcript.pdf
+    │
+    ├── PTK Activities Transcript.pdf
+    ├── PTK Edge.png
+    └── PTK.jpg
 ```
 
 ## Licensing & Intellectual Property
